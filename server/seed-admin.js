@@ -1,0 +1,13 @@
+import mongoose from 'mongoose';
+import config from '../config/config.js';
+import User from './models/user.model.js';
+const email = process.env.ADMIN_EMAIL || 'admin@portfolio.com';
+const password = process.env.ADMIN_PASSWORD;
+if (!password || password.length < 6) throw new Error('Set ADMIN_PASSWORD (at least 6 characters) in your .env before seeding.');
+await mongoose.connect(config.mongoUri);
+let admin = await User.findOne({ email });
+if (!admin) admin = new User({ name: 'Portfolio Admin', email, password, role: 'admin' });
+else admin.role = 'admin';
+await admin.save();
+console.log(`Admin account ready: ${email}`);
+await mongoose.disconnect();
