@@ -6,3 +6,5 @@ client/dist/
 !.env.example
 .DS_Store
 *.log
+client/cypress/videos/
+client/cypress/screenshots/

@@ -118,7 +118,7 @@ body {
 }
 
 a {
-  color: #646cff;
+  color: #7c83ff;
   text-decoration: none;
 }
 
@@ -171,7 +171,7 @@ a:hover {
 .nav-signout {
   border: 0;
   background: transparent;
-  color: #646cff;
+  color: #7c83ff;
   font: inherit;
   cursor: pointer;
   padding: 0;

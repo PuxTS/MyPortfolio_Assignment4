@@ -14,7 +14,7 @@ export default function About() {
       {/* Profile Photo */}
       <img 
         src="/Mugshot.jpg" 
-        alt="Profile" 
+        alt="Robert Morada profile photo" width="160" height="160" decoding="async" 
         className="about-profile-img" 
       />
 
