@@ -26,6 +26,9 @@ export default function About() {
         <p>
           Hello! I am Robert Morada, a game programming student specializing in C# game engines, core gameplay physics, and custom mechanics. I pair technical logic and software architecture with intuitive UI/UX design to build responsive web apps and interactive games.
         </p>
+        <p>
+          This is the new Changes for Part 4
+        </p>
       </div>
 
       {/* PDF Resume Link */}
